@@ -469,11 +469,7 @@ curl -sS -X POST "http://localhost:5000/api/v1/nfe/emitir?gerarDanfe=true" \
 
 O status retornará `danfePdfBase64`. Decodifique esse valor e salve como PDF na aplicação cliente.
 
-A geração de PDF usa QuestPDF por meio da dependência `NFEDanfe`; o projeto configura a licença como `LicenseType.Community` antes de gerar o PDF:
-
-```csharp
-QuestPDF.Settings.License = LicenseType.Community;
-```
+A geração de PDF usa PDFsharp (licença MIT) por meio da dependência `NFEDanfe`, no leiaute da Reforma Tributária (NT 2026.010). Sem Arial no sistema, como na imagem Docker, é usada a fonte Roboto que acompanha o pacote.
 
 O pacote `NFEEmissor.Cli` não inclui geração de DANFE para evitar um pacote de ferramenta muito grande. Use a API ou a dependência `NFEDanfe` diretamente para DANFE.
 

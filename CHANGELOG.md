@@ -1,5 +1,11 @@
 # Changelog
 
+## Não lançado
+
+- DANFE no leiaute da Reforma Tributária (NT 2026.010), com `NFEDanfe` 2.5.0.
+- Removido o QuestPDF: a geração de PDF usa somente PDFsharp, com licença MIT.
+- `System.Security.Cryptography.Xml` atualizado para 10.0.16, que corrige vulnerabilidades conhecidas no pacote `Pkcs`.
+
 ## 0.3.3 - 2026-06-28
 
 - Fixadas por SHA as GitHub Actions usadas nos workflows de CI, publicação e Scorecard.
