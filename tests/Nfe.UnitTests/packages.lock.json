@@ -20,9 +20,9 @@
       },
       "NFEDanfe": {
         "type": "Direct",
-        "requested": "[2.5.0, )",
-        "resolved": "2.5.0",
-        "contentHash": "5SeoExXsuDSIvV8u4GDd9dAiU/GGrTHIJHDh4PJ+Oyo3tMSgjrg88BvbKH4obgtrBBb7+n/BNpH9WkaeFfrKOQ==",
+        "requested": "[2.6.0, )",
+        "resolved": "2.6.0",
+        "contentHash": "xuDEHlxS26Ld/tq7Htnh7b1CXJBZYp26PSNsViFyQ2nNMtde9VtodmEx5BOa11Z6AnEllqs9vgGuVHthjbjIPA==",
         "dependencies": {
           "Barcoder": "3.0.0",
           "PDFsharp": "6.2.4",
