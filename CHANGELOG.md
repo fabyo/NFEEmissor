@@ -3,6 +3,7 @@
 ## Não lançado
 
 - DANFE no leiaute da Reforma Tributária (NT 2026.010), com `NFEDanfe` 2.6.0.
+- `NFEConsulta` 1.0.2 e `NFeSchemaDownloader` 0.2.7, com os schemas XSD atuais da SEFAZ (IBS, CBS, Imposto Seletivo e CNPJ alfanumérico). A API passa a levar só os 6 XSDs usados na validação da NF-e.
 - Removido o QuestPDF: a geração de PDF usa somente PDFsharp, com licença MIT.
 - `System.Security.Cryptography.Xml` atualizado para 10.0.16, que corrige vulnerabilidades conhecidas no pacote `Pkcs`.
 
