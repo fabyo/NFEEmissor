@@ -1,6 +1,6 @@
 # Changelog
 
-## Não lançado
+## 0.3.4 - 2026-12-25
 
 - DANFE no leiaute da Reforma Tributária (NT 2026.010), com `NFEDanfe` 2.6.0.
 - `NFEConsulta` 1.0.2 e `NFeSchemaDownloader` 0.2.7, com os schemas XSD atuais da SEFAZ (IBS, CBS, Imposto Seletivo e CNPJ alfanumérico). A API passa a levar só os 6 XSDs usados na validação da NF-e.

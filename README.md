@@ -58,7 +58,7 @@ Para instalar o CLI como tool a partir de um pacote local:
 ```bash
 dotnet tool install --global NFEEmissor.Cli \
   --add-source ./artifacts/packages \
-  --version 0.3.2
+  --version 0.3.4
 ```
 
 Depois de instalado:
@@ -70,8 +70,8 @@ nfe-emissor --help
 Quando os pacotes estiverem publicados no NuGet:
 
 ```bash
-dotnet add package NFEEmissor --version 0.3.2
-dotnet tool install --global NFEEmissor.Cli --version 0.3.2
+dotnet add package NFEEmissor --version 0.3.4
+dotnet tool install --global NFEEmissor.Cli --version 0.3.4
 ```
 
 Licença: MIT.
