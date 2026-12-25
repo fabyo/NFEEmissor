@@ -4,9 +4,9 @@
     "net10.0": {
       "NFEConsulta": {
         "type": "Direct",
-        "requested": "[0.3.0, )",
-        "resolved": "0.3.0",
-        "contentHash": "t1VVu+vnCm3Xapsm5nb7sBkIkTYB86CeNM5KI8fpn3E8nnXuuUPLcInbUqn0Oo02PeS58wy0aYaZ2Rlm6O0csA=="
+        "requested": "[1.0.2, )",
+        "resolved": "1.0.2",
+        "contentHash": "/HIXnMtpTvybKE+0YlySg7FqfzQ/H4KyZBdh/4OfJUEQ6WBURqIjpBg7MjCjPq2sOt7zMynlumMncG3vu6BGWg=="
       },
       "NFEDanfe": {
         "type": "Direct",
@@ -21,9 +21,9 @@
       },
       "NFeSchemaDownloader": {
         "type": "Direct",
-        "requested": "[0.2.3, )",
-        "resolved": "0.2.3",
-        "contentHash": "ZnKV6XfGwzfMRAyjvBLLXXDzGjTMwwf4S6q2W90zao0hD42GqenSjq00P2CMGcTpROZIZD3C8Ds/868FzFI5bQ==",
+        "requested": "[0.2.7, )",
+        "resolved": "0.2.7",
+        "contentHash": "//aUHJEI62qone8HlDJSarqbAp+2ft7CAWdKEJFYqdSqzcTMW7gvwFQlFUZz1b65zbNX5W6aRPydT4FJjUKrcQ==",
         "dependencies": {
           "Microsoft.Playwright": "1.60.0"
         }
