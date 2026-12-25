@@ -2,7 +2,7 @@
 
 ## Não lançado
 
-- DANFE no leiaute da Reforma Tributária (NT 2026.010), com `NFEDanfe` 2.5.0.
+- DANFE no leiaute da Reforma Tributária (NT 2026.010), com `NFEDanfe` 2.6.0.
 - Removido o QuestPDF: a geração de PDF usa somente PDFsharp, com licença MIT.
 - `System.Security.Cryptography.Xml` atualizado para 10.0.16, que corrige vulnerabilidades conhecidas no pacote `Pkcs`.
 
